@@ -1,7 +1,7 @@
 # Videos
 
-[Amazon AWS Polly](https://lightwizzard.com/github/unrealwordwrap/video-1/audio/speech_20230126063649158.mp3)
-[Microsoft David](https://lightwizzard.com/github/unrealwordwrap/video-1/audio/Video-1.mp3)
+* [Amazon AWS Polly](https://lightwizzard.com/github/unrealwordwrap/video-1/audio/speech_20230126063649158.mp3)
+* [Microsoft David](https://lightwizzard.com/github/unrealwordwrap/video-1/audio/Video-1.mp3)
 
 This video will explain how I implemented Word Wrap in Unreal Engine's Text Render, this project is written in C++, and it can read and write files to the Content Folder. I use the Movies folder to make sure my text files get into the game once deployed.
 
