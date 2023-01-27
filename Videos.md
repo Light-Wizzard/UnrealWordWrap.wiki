@@ -6,6 +6,9 @@ I made the first video and game using Microsoft David
 I decided to try AWS Polly
 * [Amazon AWS Polly](https://lightwizzard.com/github/unrealwordwrap/video-1/audio/speech_20230126063649158.mp3)
 
+This one was created with the voices from LOVO @ www.lovo.ai.
+* [lovo.ai](https://lightwizzard.com/github/unrealwordwrap/video-1/audio/Video-1-Lovo.mp3)
+
 Which one do you like better?
 
 This is the Text:
